@@ -1,0 +1,10 @@
+apple
+brick
+crane
+drake
+eagle
+flame
+grape
+heart
+jelly
+knife
